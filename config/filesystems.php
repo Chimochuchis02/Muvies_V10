@@ -56,6 +56,27 @@ return [
             'throw' => false,
         ],
 
+        'images' => [
+            'driver' => 'local',
+            'root' => public_path('images'),
+            'url' => env('APP_URL').'/images',
+            'visibility' => 'public',
+        ],
+
+        'trailers' => [
+            'driver' => 'local',
+            'root' => public_path('trailers'),
+            'url' => env('APP_URL').'/trailers',
+            'visibility' => 'public',
+        ],
+
+        'demos' => [
+            'driver' => 'local',
+            'root' => public_path('audios'),
+            'url' => env('APP_URL').'/audios',
+            'visibility' => 'public',
+        ],
+
     ],
 
     /*
